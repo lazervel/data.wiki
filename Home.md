@@ -11,16 +11,6 @@
 [Github Discussion](https://github.com/lazervel/data/discussions) |
 [Pull Request](https://github.com/lazervel/data/pulls)
 
-## Composer via Installation
-
-Installation is super-easy via [Composer](https://getcomposer.org)
-
-```bash
-composer require container/data
-```
-
-or add it by hand to your `composer.json` file.
-
 ## Manipulators
 
 - [Array Assoc](#array-assoc-manipulator)
